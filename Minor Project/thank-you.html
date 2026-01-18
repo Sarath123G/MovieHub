@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <!-- Custom CSS -->
+    <style>
+        body {
+            background-image: url('thank u.jpg');
+            background-color: #f8f9fa; /* Light gray background */
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Full height of viewport */
+        }
+        .thank-you-container {
+            max-width: 600px;
+            margin: auto;
+            padding: 50px 20px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            margin-top: 50px;
+            flex: 1; /* Fill remaining vertical space */
+        }
+        .thank-you-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #343a40; /* Dark color for title */
+        }
+        .thank-you-message {
+            text-align: center;
+            font-size: 18px;
+            color: #343a40; /* Dark color for message */
+        }
+        .footer {
+            flex-shrink: 0; /* Do not shrink footer */
+            width: 100%;
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="index.html">
+            <img src="logo.png" width="30" height="30" class="d-inline-block align-top" alt="MovieHub Logo">
+            MovieHub
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Recommended Movies</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="highest-rated.html">Highest Rated Movies</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="form.html">Feedback Form</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main content -->
+    <div class="container mt-4">
+        <div class="thank-you-container">
+            <h1 class="thank-you-title">Thank You!</h1>
+            <p class="thank-you-message">Your response has been recorded.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer mt-auto">
+        <div class="container">
+            <p>&copy; 2024 MovieHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS and custom scripts -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

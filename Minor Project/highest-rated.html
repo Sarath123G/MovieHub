@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highest Rated Movies</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <!-- Custom CSS -->
+    <style>
+        body {
+            background-image: url('top rated.jpg'); /* Background image */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #ffffff; /* Text color */
+            min-height: 100vh;
+            position: relative;
+        }
+        .movie-container {
+            margin-top: 50px;
+        }
+        .movie-card {
+            background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent background */
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out; /* Smooth transition */
+        }
+        .movie-card:hover {
+            transform: scale(1.05); /* Scale up on hover */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add shadow on hover */
+        }
+        .movie-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .movie-details {
+            font-size: 16px;
+        }
+        .footer {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            background-color: #343a40; /* Dark background color for footer */
+            color: #ffffff; /* White text color */
+            text-align: center;
+            padding: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="index.html">
+            <img src="logo.png" width="30" height="30" class="d-inline-block align-top" alt="MovieHub Logo">
+            MovieHub
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Recommended Movies</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="highest-rated.html">Highest Rated Movies</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="form.html">Feedback Form</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main content -->
+    <div class="container movie-container">
+        <h1 class="text-center mb-4">Highest Rated Movies</h1>
+
+        <!-- Movie Cards -->
+        <div class="row">
+            <!-- Movie 1 -->
+            <div class="col-md-6">
+                <div class="card movie-card">
+                    <img src="thumbnail 2.jpg" class="card-img-top" alt="Movie 11">
+                    <div class="card-body">
+                        <h5 class="card-title movie-title">Movie 1</h5>
+                        <p class="card-text movie-details">Director: Director U</p>
+                        <p class="card-text movie-details">Cast: Actor AA, Actress BB</p>
+                        <a href="movie-details.html" class="btn btn-primary">More Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 2 -->
+            <div class="col-md-6">
+                <div class="card movie-card">
+                    <img src="thumbnail 2.jpg" class="card-img-top" alt="Movie 12">
+                    <div class="card-body">
+                        <h5 class="card-title movie-title">Movie 2</h5>
+                        <p class="card-text movie-details">Director: Director V</p>
+                        <p class="card-text movie-details">Cast: Actor CC, Actress DD</p>
+                        <a href="movie-details.html" class="btn btn-primary">More Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 3 -->
+            <div class="col-md-6">
+                <div class="card movie-card">
+                    <img src="thumbnail 2.jpg" class="card-img-top" alt="Movie 3">
+                    <div class="card-body">
+                        <h5 class="card-title movie-title">Movie 3</h5>
+                        <p class="card-text movie-details">Director: Director W</p>
+                        <p class="card-text movie-details">Cast: Actor EE, Actress FF</p>
+                        <a href="movie-details.html" class="btn btn-primary">More Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 4 -->
+            <div class="col-md-6">
+                <div class="card movie-card">
+                    <img src="thumbnail 2.jpg" class="card-img-top" alt="Movie 14">
+                    <div class="card-body">
+                        <h5 class="card-title movie-title">Movie 4</h5>
+                        <p class="card-text movie-details">Director: Director X</p>
+                        <p class="card-text movie-details">Cast: Actor GG, Actress HH</p>
+                        <a href="movie-details.html" class="btn btn-primary">More Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 5 -->
+            <div class="col-md-6">
+                <div class="card movie-card">
+                    <img src="thumbnail 2.jpg" class="card-img-top" alt="Movie 5">
+                    <div class="card-body">
+                        <h5 class="card-title movie-title">Movie 5</h5>
+                        <p class="card-text movie-details">Director: Director Y</p>
+                        <p class="card-text movie-details">Cast: Actor II, Actress JJ</p>
+                        <a href="movie-details.html" class="btn btn-primary">More Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 6 -->
+            <div class="col-md-6">
+                <div class="card movie-card">
+                    <img src="thumbnail 2.jpg" class="card-img-top" alt="Movie 6">
+                    <div class="card-body">
+                        <h5 class="card-title movie-title">Movie 6</h5>
+                        <p class="card-text movie-details">Director: Director Z</p>
+                        <p class="card-text movie-details">Cast: Actor KK, Actress LL</p>
+                        <a href="movie-details.html" class="btn btn-primary">More Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 7 -->
+            <div class="col-md-6">
+                <div class="card movie-card">
+                    <img src="thumbnail 2.jpg" class="card-img-top" alt="Movie 7">
+                    <div class="card-body">
+                        <h5 class="card-title movie-title">Movie 7</h5>
+                        <p class="card-text movie-details">Director: Director AA</p>
+                        <p class="card-text movie-details">Cast: Actor MM, Actress NN</p>
+                        <a href="movie-details.html" class="btn btn-primary">More Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 8 -->
+            <div class="col-md-6">
+                <div class="card movie-card">
+                    <img src="thumbnail 2.jpg" class="card-img-top" alt="Movie 8">
+                    <div class="card-body">
+                        <h5 class="card-title movie-title">Movie 8</h5>
+                        <p class="card-text movie-details">Director: Director BB</p>
+                        <p class="card-text movie-details">Cast: Actor OO, Actress PP</p>
+                        <a href="movie-details.html" class="btn btn-primary">More Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 9 -->
+            <div class="col-md-6">
+                <div class="card movie-card">
+                    <img src="thumbnail 2.jpg" class="card-img-top" alt="Movie 9">
+                    <div class="card-body">
+                        <h5 class="card-title movie-title">Movie 9</h5>
+                        <p class="card-text movie-details">Director: Director CC</p>
+                        <p class="card-text movie-details">Cast: Actor QQ, Actress RR</p>
+                        <a href="movie-details.html" class="btn btn-primary">More Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 10 -->
+            <div class="col-md-6">
+                <div class="card movie-card">
+                    <img src="thumbnail 2.jpg" class="card-img-top" alt="Movie 10">
+                    <div class="card-body">
+                        <h5 class="card-title movie-title">Movie 10</h5>
+                        <p class="card-text movie-details">Director: Director DD</p>
+                        <p class="card-text movie-details">Cast: Actor SS, Actress TT</p>
+                        <a href="movie-details.html" class="btn btn-primary">More Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer mt-auto">
+        <div class="container">
+            <p>&copy; 2024 MovieHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS and custom scripts -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
